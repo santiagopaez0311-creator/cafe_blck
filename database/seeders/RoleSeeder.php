@@ -10,6 +10,7 @@ class RoleSeeder extends Seeder
     public function run(): void
     {
         $roles = [
+            ['nombre' => 'supervisor', 'descripcion' => 'Revisa reportes y cierres'],
             ['nombre' => 'administrador', 'descripcion' => 'Acceso total al sistema'],
             ['nombre' => 'cajero',        'descripcion' => 'Cuentas, pagos y cierres'],
             ['nombre' => 'mesero',        'descripcion' => 'Mesas y pedidos'],
