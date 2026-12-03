@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -10,7 +9,7 @@
 <body class="bg-black text-light">
 <main class="container py-5" style="max-width:420px">
     <h1 class="h4 text-center mb-4" style="letter-spacing:.3em">
-        {{ strtoupper(config('app.name')) }}
+        Acceso Café BLCK CO
     </h1>
 
     <form method="POST" action="{{ route('login.store') }}" novalidate>
@@ -46,8 +45,9 @@
         </div>
 
         <button type="submit" class="btn btn-light w-100">
-            Ingresar
+            Ingresar al sistema
         </button>
+        <p class="text-secondary text-center mt-3">Solo personal autorizado</p>
     </form>
 </main>
 </body>
