@@ -31,7 +31,6 @@ class AuthController extends Controller
             [
                 'email'    => $credenciales['email'],
                 'password' => $credenciales['password'],
-                'activo'   => true,
             ],
             $recordar
         )) {
