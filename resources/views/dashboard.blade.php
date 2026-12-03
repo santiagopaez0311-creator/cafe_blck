@@ -12,6 +12,11 @@
     <h1 class="h4" style="letter-spacing:.2em">PANEL ADMINISTRATIVO</h1>
     <p class="text-secondary mb-4">
         Hola, <strong>{{ auth()->user()->name }}</strong>
+        @if(auth()->user()->esAdministrador())
+    <div class="alert alert-warning">
+        Zona de administrador: aquí irá la gestión de usuarios.
+    </div>
+@endif
         <p class="text-secondary">
     Correo: {{ auth()->user()->email }}<br>
     Último acceso: {{ auth()->user()->ultimo_acceso?->format('d/m/Y H:i') }}
