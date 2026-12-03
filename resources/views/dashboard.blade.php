@@ -17,7 +17,7 @@
 </p>
         · Rol: <strong>{{ auth()->user()->role->nombre }}</strong>
     </p>
-
+    <p class="text-secondary">Teléfono: {{ auth()->user()->telefono ?? 'Sin registrar' }}</p>
     <form method="POST" action="{{ route('logout') }}">
         @csrf
         <button type="submit" class="btn btn-outline-light btn-sm">Cerrar sesión</button>
