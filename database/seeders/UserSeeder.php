@@ -11,6 +11,17 @@ class UserSeeder extends Seeder
     public function run(): void
     {
         $rolAdmin = Role::where('nombre', 'administrador')->firstOrFail();
+        $rolCajero = Role::where('nombre', 'cajero')->firstOrFail();
+
+User::updateOrCreate(
+    ['email' => 'cajero@blckco.test'],
+    [
+        'name'     => 'Cajero BLCK',
+        'password' => 'Cajero_2026*',
+        'role_id'  => $rolCajero->id,
+        'activo'   => true,
+    ]
+);
 
         User::updateOrCreate(
             ['email' => 'admin@blckco.test'],

@@ -37,7 +37,7 @@ class AuthController extends Controller
             $request->session()->regenerate();
             $request->user()->forceFill(['ultimo_acceso' => now()])->save();
 
-            return redirect()->intended(route('dashboard'));
+            return redirect()->intended(route('panel'));
         }
 
         return back()
