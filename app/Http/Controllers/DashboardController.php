@@ -10,4 +10,9 @@ class DashboardController extends Controller
 {
     return view('dashboard'); 
 }
+
+public function acerca(): View
+{
+    return view('acerca');
+}
 }

@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Panel | {{ config('app.name') }}</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <a href="{{ route('acerca') }}" class="btn btn-outline-light btn-sm">Acerca</a>
 </head>
 <body class="bg-black text-light">
 <main class="container py-5">

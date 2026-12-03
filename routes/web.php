@@ -18,6 +18,9 @@ Route::middleware('guest')->group(function () {
 Route::middleware('auth')->group(function () {
     Route::get('/panel', [DashboardController::class, 'index'])
     ->name('dashboard');
+    
+    Route::get('/acerca', [DashboardController::class, 'acerca'])
+    ->name('acerca');
 
     Route::post('/logout', [AuthController::class, 'logout'])
         ->name('logout');
